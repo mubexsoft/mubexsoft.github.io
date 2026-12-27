@@ -1,6 +1,6 @@
 "use strict";
 
-const API_URL = "https://mubexsoft.github.io/mobile_api/mubex_website_api.json";
+const API_URL = "/mobile_api/mubex_website_api.json";
 
 const appStage = document.getElementById("appStage");
 const loadingSpinner = document.getElementById("loadingSpinner");
