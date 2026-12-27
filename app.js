@@ -1,6 +1,6 @@
 "use strict";
 
-const API_URL = "/mobile_api/mubex_website_api.json";
+const API_URL = "https://mubexlabs.com/mobile_api/mubex_website_api.json";
 
 
 const appGrid = document.getElementById("appGrid");
